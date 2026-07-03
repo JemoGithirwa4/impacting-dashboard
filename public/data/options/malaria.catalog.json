@@ -1,0 +1,660 @@
+{
+  "disease": "malaria",
+  "countries": [
+    "cameroon",
+    "kenya",
+    "mozambique"
+  ],
+  "speciesByCountry": {
+    "cameroon": [
+      "arabiensis",
+      "brohieri",
+      "carnevalei",
+      "christyi",
+      "cinereus",
+      "coluzzii_gambiae_m form",
+      "coustani",
+      "coustani complex",
+      "demeilloni",
+      "funestus",
+      "funestus complex",
+      "gambiae complex",
+      "gambiae_s form",
+      "gambiae_s form_m form",
+      "hancocki",
+      "hybrid_funestus_rivulorum-like",
+      "implexus",
+      "leesoni",
+      "longipalpis",
+      "maculipalpis",
+      "marshallii",
+      "marshallii complex",
+      "melas",
+      "moucheti",
+      "multicinctus",
+      "namibiensis",
+      "nili",
+      "nili complex",
+      "obscurus",
+      "ovengensis",
+      "paludis",
+      "pharoensis",
+      "pretoriensis",
+      "rivulorum",
+      "rivulorum like",
+      "rufipes",
+      "smithii",
+      "somalicus",
+      "squamosus",
+      "tenebrosus",
+      "wellcomei",
+      "ziemanni"
+    ],
+    "kenya": [
+      "arabiensis",
+      "ardensis",
+      "christyi",
+      "coluzzii_gambiae_m form",
+      "coustani",
+      "coustani complex",
+      "culicifacies",
+      "demeilloni",
+      "dthali",
+      "funestus",
+      "funestus complex",
+      "gambiae complex",
+      "gambiae_s form",
+      "gambiae_s form_m form",
+      "garnhami",
+      "gibbinsi",
+      "harperi",
+      "implexus",
+      "leesoni",
+      "longipalpis",
+      "maculipalpis",
+      "marshallii",
+      "marshallii complex",
+      "merus",
+      "moucheti",
+      "natalensis",
+      "nili",
+      "nili complex",
+      "parensis",
+      "pharoensis",
+      "pretoriensis",
+      "quadriannulatus sp. b",
+      "rivulorum",
+      "rivulorum complex",
+      "rufipes",
+      "salbaii",
+      "smithii",
+      "squamosus",
+      "swahilicus",
+      "symesi",
+      "theileri",
+      "vaneedeni",
+      "wilsoni",
+      "ziemanni"
+    ],
+    "mozambique": [
+      "arabiensis",
+      "coustani",
+      "coustani complex",
+      "demeilloni",
+      "distinctus",
+      "funestus",
+      "funestus complex",
+      "gambiae complex",
+      "gambiae_s form",
+      "gambiae_s form_m form",
+      "garnhami",
+      "leesoni",
+      "letabensis",
+      "listeri",
+      "longipalpis",
+      "marshallii",
+      "merus",
+      "multicolor",
+      "parensis",
+      "pharoensis",
+      "pretoriensis",
+      "quadriannulatus",
+      "rivulorum",
+      "rivulorum complex",
+      "rivulorum like",
+      "rufipes",
+      "salbaii",
+      "squamosus",
+      "tenebrosus",
+      "theileri",
+      "wellcomei",
+      "ziemanni"
+    ]
+  },
+  "datetimeRange": {
+    "min": "1984-01-01",
+    "max": "2021-12-31",
+    "step": "P1Y"
+  },
+  "viewCenterByCountry": {
+    "cameroon": [
+      12.441000001731801,
+      6.946833500954515
+    ],
+    "kenya": [
+      37.17515000517483,
+      -0.15000000002074687
+    ],
+    "mozambique": [
+      35.98700000500943,
+      -20.875000002745754
+    ]
+  },
+  "dataSource": "Malaria Atlas Project",
+  "yearRange": {
+    "min": 1984,
+    "max": 2021
+  },
+  "yearRangeByCountry": {
+    "kenya": {
+      "min": 1984,
+      "max": 2020
+    },
+    "cameroon": {
+      "min": 1987,
+      "max": 2021
+    },
+    "mozambique": {
+      "min": 1991,
+      "max": 2020
+    }
+  },
+  "yearRangeByCountrySpecies": {
+    "kenya": {
+      "gambiae complex": {
+        "min": 1984,
+        "max": 2020
+      },
+      "arabiensis": {
+        "min": 1986,
+        "max": 2020
+      },
+      "funestus": {
+        "min": 1984,
+        "max": 2020
+      },
+      "funestus complex": {
+        "min": 1984,
+        "max": 2019
+      },
+      "gibbinsi": {
+        "min": 1998,
+        "max": 2011
+      },
+      "merus": {
+        "min": 1990,
+        "max": 2013
+      },
+      "gambiae_s form_m form": {
+        "min": 1985,
+        "max": 2014
+      },
+      "coustani": {
+        "min": 1986,
+        "max": 2018
+      },
+      "pharoensis": {
+        "min": 1984,
+        "max": 2020
+      },
+      "gambiae_s form": {
+        "min": 1994,
+        "max": 2020
+      },
+      "natalensis": {
+        "min": 2011,
+        "max": 2011
+      },
+      "nili": {
+        "min": 1992,
+        "max": 2011
+      },
+      "ardensis": {
+        "min": 2012,
+        "max": 2012
+      },
+      "theileri": {
+        "min": 1986,
+        "max": 1986
+      },
+      "christyi": {
+        "min": 1986,
+        "max": 2015
+      },
+      "parensis": {
+        "min": 2000,
+        "max": 2017
+      },
+      "squamosus": {
+        "min": 1989,
+        "max": 2019
+      },
+      "pretoriensis": {
+        "min": 1992,
+        "max": 2016
+      },
+      "coustani complex": {
+        "min": 2004,
+        "max": 2020
+      },
+      "demeilloni": {
+        "min": 1986,
+        "max": 2011
+      },
+      "rivulorum": {
+        "min": 1998,
+        "max": 2019
+      },
+      "longipalpis": {
+        "min": 2011,
+        "max": 2017
+      },
+      "leesoni": {
+        "min": 2001,
+        "max": 2017
+      },
+      "rufipes": {
+        "min": 1998,
+        "max": 2015
+      },
+      "implexus": {
+        "min": 2002,
+        "max": 2019
+      },
+      "vaneedeni": {
+        "min": 2014,
+        "max": 2017
+      },
+      "marshallii complex": {
+        "min": 2004,
+        "max": 2008
+      },
+      "maculipalpis": {
+        "min": 1992,
+        "max": 2016
+      },
+      "culicifacies": {
+        "min": 2006,
+        "max": 2006
+      },
+      "garnhami": {
+        "min": 1999,
+        "max": 1999
+      },
+      "marshallii": {
+        "min": 1986,
+        "max": 2006
+      },
+      "swahilicus": {
+        "min": 1999,
+        "max": 1999
+      },
+      "harperi": {
+        "min": 1986,
+        "max": 1986
+      },
+      "moucheti": {
+        "min": 2004,
+        "max": 2016
+      },
+      "dthali": {
+        "min": 1989,
+        "max": 2011
+      },
+      "ziemanni": {
+        "min": 2004,
+        "max": 2014
+      },
+      "wilsoni": {
+        "min": 1999,
+        "max": 1999
+      },
+      "rivulorum complex": {
+        "min": 2004,
+        "max": 2004
+      },
+      "nili complex": {
+        "min": 1992,
+        "max": 2011
+      },
+      "symesi": {
+        "min": 2011,
+        "max": 2011
+      },
+      "smithii": {
+        "min": 1989,
+        "max": 1989
+      },
+      "salbaii": {
+        "min": 2011,
+        "max": 2011
+      }
+    },
+    "cameroon": {
+      "gambiae complex": {
+        "min": 1989,
+        "max": 2021
+      },
+      "funestus": {
+        "min": 1989,
+        "max": 2021
+      },
+      "gambiae_s form": {
+        "min": 1997,
+        "max": 2021
+      },
+      "gambiae_s form_m form": {
+        "min": 1987,
+        "max": 2019
+      },
+      "nili": {
+        "min": 1989,
+        "max": 2019
+      },
+      "hancocki": {
+        "min": 1998,
+        "max": 2018
+      },
+      "paludis": {
+        "min": 1997,
+        "max": 2019
+      },
+      "marshallii": {
+        "min": 1998,
+        "max": 2019
+      },
+      "moucheti": {
+        "min": 1991,
+        "max": 2019
+      },
+      "coustani complex": {
+        "min": 1997,
+        "max": 2018
+      },
+      "coluzzii_gambiae_m form": {
+        "min": 1998,
+        "max": 2021
+      },
+      "coustani": {
+        "min": 1991,
+        "max": 2011
+      },
+      "ziemanni": {
+        "min": 1997,
+        "max": 2019
+      },
+      "arabiensis": {
+        "min": 1990,
+        "max": 2019
+      },
+      "nili complex": {
+        "min": 1988,
+        "max": 2018
+      },
+      "rufipes": {
+        "min": 1991,
+        "max": 2018
+      },
+      "pretoriensis": {
+        "min": 1998,
+        "max": 2011
+      },
+      "melas": {
+        "min": 1997,
+        "max": 2010
+      },
+      "leesoni": {
+        "min": 1998,
+        "max": 2017
+      },
+      "funestus complex": {
+        "min": 1989,
+        "max": 2019
+      },
+      "pharoensis": {
+        "min": 1990,
+        "max": 2021
+      },
+      "longipalpis": {
+        "min": 2011,
+        "max": 2011
+      },
+      "wellcomei": {
+        "min": 1998,
+        "max": 2018
+      },
+      "squamosus": {
+        "min": 1991,
+        "max": 2007
+      },
+      "obscurus": {
+        "min": 1998,
+        "max": 2014
+      },
+      "multicinctus": {
+        "min": 2018,
+        "max": 2018
+      },
+      "ovengensis": {
+        "min": 1998,
+        "max": 2014
+      },
+      "demeilloni": {
+        "min": 2018,
+        "max": 2018
+      },
+      "brohieri": {
+        "min": 2015,
+        "max": 2015
+      },
+      "smithii": {
+        "min": 1998,
+        "max": 2018
+      },
+      "cinereus": {
+        "min": 2018,
+        "max": 2018
+      },
+      "tenebrosus": {
+        "min": 2018,
+        "max": 2018
+      },
+      "christyi": {
+        "min": 2018,
+        "max": 2018
+      },
+      "carnevalei": {
+        "min": 1998,
+        "max": 2007
+      },
+      "marshallii complex": {
+        "min": 2000,
+        "max": 2018
+      },
+      "rivulorum like": {
+        "min": 2021,
+        "max": 2021
+      },
+      "hybrid_funestus_rivulorum-like": {
+        "min": 2021,
+        "max": 2021
+      },
+      "somalicus": {
+        "min": 2009,
+        "max": 2009
+      },
+      "rivulorum": {
+        "min": 2001,
+        "max": 2001
+      },
+      "maculipalpis": {
+        "min": 2011,
+        "max": 2011
+      },
+      "implexus": {
+        "min": 1998,
+        "max": 1998
+      }
+    },
+    "mozambique": {
+      "leesoni": {
+        "min": 2015,
+        "max": 2018
+      },
+      "tenebrosus": {
+        "min": 1997,
+        "max": 2018
+      },
+      "arabiensis": {
+        "min": 1995,
+        "max": 2020
+      },
+      "funestus complex": {
+        "min": 1997,
+        "max": 2018
+      },
+      "funestus": {
+        "min": 1998,
+        "max": 2020
+      },
+      "squamosus": {
+        "min": 2001,
+        "max": 2017
+      },
+      "salbaii": {
+        "min": 2015,
+        "max": 2015
+      },
+      "quadriannulatus": {
+        "min": 2015,
+        "max": 2020
+      },
+      "gambiae_s form": {
+        "min": 2002,
+        "max": 2015
+      },
+      "merus": {
+        "min": 1995,
+        "max": 2018
+      },
+      "rufipes": {
+        "min": 2001,
+        "max": 2017
+      },
+      "gambiae complex": {
+        "min": 1991,
+        "max": 2019
+      },
+      "multicolor": {
+        "min": 2015,
+        "max": 2015
+      },
+      "pharoensis": {
+        "min": 2001,
+        "max": 2018
+      },
+      "coustani": {
+        "min": 2015,
+        "max": 2017
+      },
+      "ziemanni": {
+        "min": 2015,
+        "max": 2018
+      },
+      "listeri": {
+        "min": 2015,
+        "max": 2017
+      },
+      "gambiae_s form_m form": {
+        "min": 2000,
+        "max": 2003
+      },
+      "parensis": {
+        "min": 2015,
+        "max": 2018
+      },
+      "marshallii": {
+        "min": 2015,
+        "max": 2017
+      },
+      "letabensis": {
+        "min": 2001,
+        "max": 2008
+      },
+      "demeilloni": {
+        "min": 2015,
+        "max": 2015
+      },
+      "wellcomei": {
+        "min": 2003,
+        "max": 2003
+      },
+      "garnhami": {
+        "min": 2015,
+        "max": 2015
+      },
+      "pretoriensis": {
+        "min": 2017,
+        "max": 2017
+      },
+      "rivulorum": {
+        "min": 2015,
+        "max": 2018
+      },
+      "rivulorum complex": {
+        "min": 2009,
+        "max": 2009
+      },
+      "longipalpis": {
+        "min": 2017,
+        "max": 2017
+      },
+      "theileri": {
+        "min": 2017,
+        "max": 2017
+      },
+      "coustani complex": {
+        "min": 2015,
+        "max": 2015
+      },
+      "distinctus": {
+        "min": 2017,
+        "max": 2017
+      },
+      "rivulorum like": {
+        "min": 2017,
+        "max": 2017
+      }
+    }
+  },
+  "viewBoundsByCountry": {
+    "cameroon": [
+      8.982000001250304,
+      1.8166670002527934,
+      15.900000002213297,
+      12.077000001656236
+    ],
+    "kenya": [
+      33.97200000472894,
+      -4.65000000064586,
+      40.37830000562071,
+      4.350000000604366
+    ],
+    "mozambique": [
+      31.99900000445429,
+      -26.833000003461972,
+      39.97500000556456,
+      -14.917000002029534
+    ]
+  }
+}

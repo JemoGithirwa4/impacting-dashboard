@@ -1,0 +1,1949 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.52,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.7,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.52,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.17,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.17,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.52,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.7,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.52,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.18,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.18,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.53,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.7,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.65,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.53,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.35,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.18,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.05,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "variable": "precipitation",
+        "intensity": 0.17,
+        "name": "Rainfall anomaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38,
+          -3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.52,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.7,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.52,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.17,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.17,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.52,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.7,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.52,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.18,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.18,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.53,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.7,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.65,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.53,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.35,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.18,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.05,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "variable": "temperature_avg",
+        "intensity": 0.17,
+        "name": "Temperature rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.52,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.7,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.52,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.17,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.17,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.52,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.7,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.52,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.18,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.18,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.53,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.7,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.65,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.53,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.35,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.18,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.05,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "variable": "land_cover",
+        "intensity": 0.17,
+        "name": "Land-use change"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -19
+        ]
+      }
+    }
+  ]
+}

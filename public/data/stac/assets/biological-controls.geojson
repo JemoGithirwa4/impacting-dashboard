@@ -1,0 +1,4109 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "intervention_type": "irs",
+        "name": "Kilifi IRS zone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              -2.8
+            ],
+            [
+              40.4,
+              -2.8
+            ],
+            [
+              40.4,
+              -3.6
+            ],
+            [
+              39.6,
+              -3.6
+            ],
+            [
+              39.6,
+              -2.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "disease": "dengue",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "intervention_type": "vector_control",
+        "name": "Douala vector control"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              4.2
+            ],
+            [
+              10,
+              4.2
+            ],
+            [
+              10,
+              3.8
+            ],
+            [
+              9.5,
+              3.8
+            ],
+            [
+              9.5,
+              4.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-02",
+        "timestamp": "2022-02-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-03",
+        "timestamp": "2022-03-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-05",
+        "timestamp": "2022-05-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-06",
+        "timestamp": "2022-06-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-08",
+        "timestamp": "2022-08-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-09",
+        "timestamp": "2022-09-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-11",
+        "timestamp": "2022-11-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2022-12",
+        "timestamp": "2022-12-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-01",
+        "timestamp": "2023-01-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-03",
+        "timestamp": "2023-03-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-04",
+        "timestamp": "2023-04-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-07",
+        "timestamp": "2023-07-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-09",
+        "timestamp": "2023-09-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-10",
+        "timestamp": "2023-10-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2023-12",
+        "timestamp": "2023-12-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-01",
+        "timestamp": "2024-01-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-02",
+        "timestamp": "2024-02-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-04",
+        "timestamp": "2024-04-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-05",
+        "timestamp": "2024-05-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-07",
+        "timestamp": "2024-07-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-08",
+        "timestamp": "2024-08-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-10",
+        "timestamp": "2024-10-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-11",
+        "timestamp": "2024-11-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "disease": "malaria",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "intervention_type": "larviciding",
+        "name": "Beira larviciding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.5,
+              -19.5
+            ],
+            [
+              35.2,
+              -19.5
+            ],
+            [
+              35.2,
+              -20.2
+            ],
+            [
+              34.5,
+              -20.2
+            ],
+            [
+              34.5,
+              -19.5
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

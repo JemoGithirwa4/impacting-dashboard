@@ -1,0 +1,41 @@
+{
+  "id": "dengue-dashboard",
+  "title": "Aedes aegypti",
+  "description": "Aedes aegypti vector suitability.",
+  "template_id": "dengue",
+  "query_params": {
+    "country": "kenya",
+    "disease": "dengue",
+    "species": ["ae_aegypti"],
+    "datetime": "2026-01-01/2026-12-31"
+  },
+  "layers": [
+    {
+      "stac_ref": { "collection": "disease-risk-models" },
+      "filter_fields": ["country", "disease", "datetime"],
+      "visible": true,
+      "z_index": 10,
+      "purpose": "focus",
+      "title": "Aedes aegypti suitability",
+      "opacity": 0.85,
+      "x_maplibre": {
+        "layer_type": "raster",
+        "paint": { "raster-opacity": 0.85 }
+      },
+      "x_dashboard": {
+        "wms_catalog": "aedes-aegypti"
+      }
+    }
+  ],
+  "time_config": {
+    "enabled": true,
+    "field": "datetime",
+    "step": "P1M"
+  },
+  "view_config": {
+    "center": [37.175, -0.15],
+    "zoom": 5,
+    "min_zoom": 4,
+    "max_zoom": 14
+  }
+}

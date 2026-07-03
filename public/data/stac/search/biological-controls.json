@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "interventions-kenya-malaria",
+      "properties": { "country": "kenya", "disease": "malaria" },
+      "assets": {
+        "interventions": {
+          "href": "/data/stac/assets/interventions-kenya.geojson",
+          "type": "application/geo+json",
+          "roles": ["data"],
+          "x_maplibre": {
+            "layer_type": "circle",
+            "paint": {
+              "circle-radius": 8,
+              "circle-color": "#7b3f40",
+              "circle-opacity": 0.85,
+              "circle-stroke-width": 2,
+              "circle-stroke-color": "#ffffff"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

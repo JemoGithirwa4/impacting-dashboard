@@ -1,0 +1,17 @@
+/* IMPACTING brand palette — aligned with impacting-project.eu */
+:root {
+  --impacting-cream: #fdf8e1;
+  --impacting-cream-deep: #f5efd8;
+  --impacting-surface: #ffffff;
+  --impacting-surface-muted: #edf1f4;
+  --impacting-forest: #19443c;
+  --impacting-forest-dark: #163a2d;
+  --impacting-maroon: #783e45;
+  --impacting-gold: #e0cd67;
+  --impacting-white: #ffffff;
+  --impacting-muted: #5c6f69;
+
+  /* Layout */
+  --impacting-page-bg: #f7f7f5;
+  --impacting-radius: 0.5rem;
+}

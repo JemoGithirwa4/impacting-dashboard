@@ -1,0 +1,1523 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Kilifi coast",
+        "observation_type": "occurrence",
+        "id": "OCC-88421"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.86,
+          -3.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Kisumu",
+        "observation_type": "occurrence",
+        "id": "OCC-88420"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77,
+          -0.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Mombasa",
+        "observation_type": "occurrence",
+        "id": "OCC-88419"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.67,
+          -4.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "year": 2023,
+        "site": "Malindi",
+        "observation_type": "occurrence",
+        "id": "OCC-88418"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.12,
+          -3.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Nakuru",
+        "observation_type": "occurrence",
+        "id": "OCC-88417"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.82,
+          -1.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "year": 2023,
+        "site": "Yaoundé",
+        "observation_type": "occurrence",
+        "id": "OCC-88398"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5,
+          3.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Douala",
+        "observation_type": "occurrence",
+        "id": "OCC-88397"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7,
+          4.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Garoua",
+        "observation_type": "occurrence",
+        "id": "OCC-88396"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          9.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Maputo",
+        "observation_type": "occurrence",
+        "id": "OCC-88355"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.57,
+          -25.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-06",
+        "timestamp": "2023-06-15T00:00:00Z",
+        "year": 2023,
+        "site": "Beira",
+        "observation_type": "occurrence",
+        "id": "OCC-88354"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.84,
+          -19.84
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Nampula",
+        "observation_type": "occurrence",
+        "id": "OCC-88353"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.27,
+          -15.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Mombasa",
+        "observation_type": "occurrence",
+        "id": "OCC-88312"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6,
+          -4.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 1",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.141000000000005,
+          -2.642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 2",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.458600000000004,
+          -2.3362999999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 3",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.7762,
+          -2.0305999999999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 4",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0938,
+          -1.7248999999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 5",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.4114,
+          -1.4192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 6",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.729,
+          -1.1135000000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 7",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.046600000000005,
+          -0.8077999999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 8",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.364200000000004,
+          -0.5020999999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 9",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6818,
+          -0.19639999999999969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 10",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9994,
+          0.10930000000000017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 11",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.317,
+          0.41500000000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 12",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6346,
+          0.7206999999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 13",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.952200000000005,
+          1.0264000000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 14",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.269800000000004,
+          1.3321000000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 15",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5874,
+          1.6378000000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 16",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.905,
+          1.9434999999999993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 17",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.2226,
+          2.249199999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 18",
+        "observation_type": "occurrence",
+        "id": "SYN-kenya-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.5402,
+          2.5549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 1",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.655,
+          3.936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 2",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.963,
+          4.2789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 3",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.270999999999999,
+          4.6218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 4",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.579,
+          4.964700000000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 5",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.887,
+          5.3076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 6",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.195,
+          5.650499999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 7",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.503,
+          5.993399999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 8",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.811,
+          6.3363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 9",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.119,
+          6.6792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 10",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.427,
+          7.0221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 11",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.735,
+          7.365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 12",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.043,
+          7.7079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 13",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.350999999999999,
+          8.0508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 14",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.658999999999999,
+          8.3937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 15",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.966999999999999,
+          8.7366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 16",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.274999999999999,
+          9.0795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 17",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.582999999999998,
+          9.4224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 18",
+        "observation_type": "occurrence",
+        "id": "SYN-cameroon-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.891,
+          9.7653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 1",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.8045,
+          -23.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 2",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2297,
+          -23.098000000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 3",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6549,
+          -22.606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 4",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0801,
+          -22.114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 5",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.5053,
+          -21.622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 6",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.9305,
+          -21.130000000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2022-07",
+        "timestamp": "2022-07-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 7",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3557,
+          -20.638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2023-08",
+        "timestamp": "2023-08-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 8",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7809,
+          -20.146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2024-09",
+        "timestamp": "2024-09-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 9",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2061,
+          -19.654000000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2022-10",
+        "timestamp": "2022-10-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 10",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6313,
+          -19.162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2023-11",
+        "timestamp": "2023-11-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 11",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0565,
+          -18.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2024-12",
+        "timestamp": "2024-12-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 12",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.481700000000004,
+          -18.178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2022-01",
+        "timestamp": "2022-01-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 13",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9069,
+          -17.686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2023-02",
+        "timestamp": "2023-02-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 14",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.332100000000004,
+          -17.194000000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_arabiensis"
+        ],
+        "disease": "malaria",
+        "period": "2024-03",
+        "timestamp": "2024-03-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 15",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7573,
+          -16.702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "ae_aegypti"
+        ],
+        "disease": "dengue",
+        "period": "2022-04",
+        "timestamp": "2022-04-15T00:00:00Z",
+        "year": 2022,
+        "site": "Site 16",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.182500000000005,
+          -16.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_gambiae"
+        ],
+        "disease": "malaria",
+        "period": "2023-05",
+        "timestamp": "2023-05-15T00:00:00Z",
+        "year": 2023,
+        "site": "Site 17",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6077,
+          -15.718000000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "species": [
+          "an_funestus"
+        ],
+        "disease": "malaria",
+        "period": "2024-06",
+        "timestamp": "2024-06-15T00:00:00Z",
+        "year": 2024,
+        "site": "Site 18",
+        "observation_type": "occurrence",
+        "id": "SYN-mozambique-17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.032900000000005,
+          -15.226000000000003
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Kenya", "country": "kenya" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [33.95, -4.68],
+            [41.89, -4.68],
+            [41.89, 5.51],
+            [33.95, 5.51],
+            [33.95, -4.68]
+          ]
+        ]
+      }
+    }
+  ]
+}

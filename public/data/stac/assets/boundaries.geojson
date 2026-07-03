@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "kenya",
+        "name": "Kenya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.95,
+              -4.68
+            ],
+            [
+              41.89,
+              -4.68
+            ],
+            [
+              41.89,
+              5.51
+            ],
+            [
+              33.95,
+              5.51
+            ],
+            [
+              33.95,
+              -4.68
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "cameroon",
+        "name": "Cameroon"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.5,
+              1.65
+            ],
+            [
+              16.2,
+              1.65
+            ],
+            [
+              16.2,
+              13.08
+            ],
+            [
+              8.5,
+              13.08
+            ],
+            [
+              8.5,
+              1.65
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "mozambique",
+        "name": "Mozambique"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.21,
+              -26.87
+            ],
+            [
+              40.84,
+              -26.87
+            ],
+            [
+              40.84,
+              -10.47
+            ],
+            [
+              30.21,
+              -10.47
+            ],
+            [
+              30.21,
+              -26.87
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

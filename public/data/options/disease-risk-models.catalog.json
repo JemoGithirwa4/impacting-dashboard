@@ -1,0 +1,29 @@
+{
+    "countries": ["kenya", "cameroon", "mozambique"],
+    "diseasesByCountry": {
+      "kenya": ["malaria", "dengue", "chikungunya"],
+      "cameroon": ["malaria", "dengue", "sleeping_sickness"],
+      "mozambique": ["malaria", "dengue", "zika"]
+    },
+    "speciesByCountryDisease": {
+      "kenya:malaria": ["an_gambiae", "an_arabiensis"],
+      "kenya:dengue": ["ae_aegypti"],
+      "kenya:chikungunya": ["ae_aegypti", "ae_albopictus"],
+      "cameroon:malaria": ["an_gambiae"],
+      "cameroon:dengue": ["ae_aegypti"],
+      "cameroon:sleeping_sickness": ["glossina_palpalis"],
+      "mozambique:malaria": ["an_gambiae", "an_funestus"],
+      "mozambique:dengue": ["ae_aegypti"],
+      "mozambique:zika": ["ae_aegypti"]
+    },
+    "datetimeRange": {
+      "min": "2020-01-01",
+      "max": "2024-12-31",
+      "step": "P1M"
+    },
+    "viewCenterByCountry": {
+      "kenya": [36.8, -1.3],
+      "cameroon": [12.4, 5.5],
+      "mozambique": [35.5, -18.7]
+    }
+  }

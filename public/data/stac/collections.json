@@ -1,0 +1,46 @@
+{
+  "collections": [
+    {
+      "type": "Collection",
+      "stac_version": "1.0.0",
+      "id": "species-occurrence",
+      "title": "Species Occurrence",
+      "description": "Vector occurrence survey points (Malaria Atlas Project) for Kenya, Cameroon, Mozambique.",
+      "license": "proprietary",
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              8.5,
+              -26.87,
+              41.89,
+              13.08
+            ]
+          ]
+        },
+        "temporal": {
+          "interval": [
+            [
+              "1985-01-01T00:00:00Z",
+              "2024-12-31T23:59:59Z"
+            ]
+          ]
+        }
+      },
+      "links": [
+        {
+          "rel": "items",
+          "href": "/api/stac/search?collections=species-occurrence",
+          "type": "application/json"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "/api/stac/collections",
+      "type": "application/json"
+    }
+  ]
+}

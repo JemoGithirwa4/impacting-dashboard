@@ -1,0 +1,74 @@
+{
+  "species": "ae_aegypti",
+  "disease": "dengue",
+  "workspace": "IMPACTING",
+  "wmsBase": "https://test-dmmg.icipe.org/geoserver/IMPACTING/wms",
+  "wmsVersion": "1.1.0",
+  "wmsFormat": "image/png",
+  "wmsTransparent": true,
+  "wmsSrs": "EPSG:3857",
+  "countries": ["kenya", "cameroon", "mozambique"],
+  "datetimeRange": {
+    "min": "2026-01-01",
+    "max": "2026-12-31",
+    "step": "P1M"
+  },
+  "viewCenterByCountry": {
+    "kenya": [37.175, -0.15],
+    "cameroon": [12.441, 6.947],
+    "mozambique": [35.987, -20.875]
+  },
+  "layersByCountry": {
+    "kenya": {
+      "style": "Aedes_Egypti_Kenya",
+      "months": {
+        "2026-01": "Aedes_Agypti_KENYA_2026-01-01",
+        "2026-02": "Aedes_Agypti_KENYA_2026-02-02",
+        "2026-03": "Aedes_Agypti_KENYA_2026-03-03",
+        "2026-04": "Aedes_Agypti_KENYA_2026-04-04",
+        "2026-05": "Aedes_Agypti_KENYA_2026-05-05",
+        "2026-06": "Aedes_Agypti_KENYA_2026-06-06",
+        "2026-07": "Aedes_Agypti_KENYA_2026-07-07",
+        "2026-08": "Aedes_Agypti_KENYA_2026-08-08",
+        "2026-09": "Aedes_Agypti_KENYA_2026-09-09",
+        "2026-10": "Aedes_Agypti_KENYA_2026-10-10",
+        "2026-11": "Aedes_Agypti_KENYA_2026-11-11",
+        "2026-12": "Aedes_Agypti_KENYA_2026-12-12"
+      }
+    },
+    "cameroon": {
+      "style": "Aedes_Aegypti_Cameroon",
+      "months": {
+        "2026-01": "Aedes_Agypti_CAMEROON_2026-01-01",
+        "2026-02": "Aedes_Agypti_CAMEROON_2026-02-02",
+        "2026-03": "Aedes_Agypti_CAMEROON_2026-03-03",
+        "2026-04": "Aedes_Agypti_CAMEROON_2026-04-04",
+        "2026-05": "Aedes_Agypti_CAMEROON_2026-05-05",
+        "2026-06": "Aedes_Agypti_CAMEROON_2026-06-06",
+        "2026-07": "Aedes_Agypti_CAMEROON_2026-07-07",
+        "2026-08": "Aedes_Agypti_CAMEROON_2026-08-08",
+        "2026-09": "Aedes_Agypti_CAMEROON_2026-09-09",
+        "2026-10": "Aedes_Agypti_CAMEROON_2026-10-10",
+        "2026-11": "Aedes_Agypti_CAMEROON_2026-11-11",
+        "2026-12": "Aedes_Agypti_CAMEROON_2026-12-12"
+      }
+    },
+    "mozambique": {
+      "style": "Aedes_Aegypti_Mozambique",
+      "months": {
+        "2026-01": "Aedes_Agypti_MOZAMBIQUE_2026-01-01",
+        "2026-02": "Aedes_Agypti_MOZAMBIQUE_2026-02-02",
+        "2026-03": "Aedes_Agypti_MOZAMBIQUE_2026-03-03",
+        "2026-04": "Aedes_Agypti_MOZAMBIQUE_2026-04-04",
+        "2026-05": "Aedes_Agypti_MOZAMBIQUE_2026-05-05",
+        "2026-06": "Aedes_Agypti_MOZAMBIQUE_2026-06-06",
+        "2026-07": "Aedes_Agypti_MOZAMBIQUE_2026-07-07",
+        "2026-08": "Aedes_Agypti_MOZAMBIQUE_2026-08-08",
+        "2026-09": "Aedes_Agypti_MOZAMBIQUE_2026-09-09",
+        "2026-10": "Aedes_Agypti_MOZAMBIQUE_2026-10-10",
+        "2026-11": "Aedes_Agypti_MOZAMBIQUE_2026-11-11",
+        "2026-12": "Aedes_Agypti_MOZAMBIQUE_2026-12-12"
+      }
+    }
+  }
+}

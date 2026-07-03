@@ -1,0 +1,67 @@
+{
+  "id": "dengue",
+  "title": "Aedes aegypti",
+  "description": "Aedes aegypti vector suitability.",
+  "keywords": ["aedes", "aegypti", "vector", "suitability", "arbovirus"],
+  "category": "Disease",
+  "icon": "thermometer",
+  "color": "#c45c26",
+  "priority": 5,
+  "is_featured": false,
+  "query_schema": {
+    "fields": {
+      "country": {
+        "type": "enum",
+        "required": true,
+        "label": "Country",
+        "options": ["kenya", "cameroon", "mozambique"],
+        "input_type": "select",
+        "group": "Location",
+        "order": 0
+      },
+      "datetime": {
+        "type": "date-range",
+        "required": false,
+        "label": "Month range",
+        "description": "Limit the time slider to selected months in 2026",
+        "input_type": "date-picker",
+        "group": "Temporal",
+        "order": 1
+      }
+    },
+    "defaults": {
+      "country": "kenya",
+      "disease": "dengue",
+      "species": ["ae_aegypti"],
+      "datetime": "2026-01-01/2026-12-31"
+    }
+  },
+  "default_configuration": {
+    "view_config": {
+      "center": [37.175, -0.15],
+      "zoom": 6,
+      "min_zoom": 4,
+      "max_zoom": 14
+    },
+    "layers": [
+      {
+        "stac_ref": { "collection": "disease-risk-models" },
+        "filter_fields": ["country", "disease", "datetime"],
+        "visible": true,
+        "z_index": 10,
+        "purpose": "focus",
+        "title": "Aedes aegypti suitability",
+        "opacity": 0.85,
+        "x_maplibre": {
+          "layer_type": "raster",
+          "paint": { "raster-opacity": 0.85 }
+        }
+      }
+    ],
+    "time_config": {
+      "enabled": true,
+      "field": "datetime",
+      "step": "P1M"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "risk_level": "high", "disease": "malaria", "country": "kenya" },
+      "geometry": { "type": "Point", "coordinates": [36.7, -1.35] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "risk_level": "medium", "disease": "malaria", "country": "kenya" },
+      "geometry": { "type": "Point", "coordinates": [37.1, -0.95] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "risk_level": "high", "disease": "malaria", "country": "kenya" },
+      "geometry": { "type": "Point", "coordinates": [34.8, 0.05] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "risk_level": "low", "disease": "malaria", "country": "kenya" },
+      "geometry": { "type": "Point", "coordinates": [39.2, -3.8] }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "templates": [
+    {
+      "id": "malaria",
+      "title": "Malaria",
+      "description": "Malaria vector occurrences.",
+      "keywords": ["malaria", "disease", "vector", "risk", "anopheles", "MAP"],
+      "category": "Disease",
+      "icon": "thermometer",
+      "priority": 10,
+      "is_featured": true,
+      "updated_at": "2026-07-01T00:00:00Z"
+    },
+    {
+      "id": "dengue",
+      "title": "Aedes aegypti",
+      "description": "Aedes aegypti vector suitability.",
+      "keywords": ["aedes", "aegypti", "vector", "suitability", "arbovirus"],
+      "category": "Disease",
+      "icon": "thermometer",
+      "priority": 5,
+      "is_featured": false,
+      "updated_at": "2026-07-01T00:00:00Z"
+    }
+  ],
+  "total": 2
+}

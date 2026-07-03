@@ -1,0 +1,92 @@
+{
+    "id": "disease-risk-models",
+    "title": "Disease Risk Models",
+    "description": "Explore geographic variations in vector-borne disease transmission risk under climate change scenarios.",
+    "keywords": ["disease", "risk", "model", "climate", "transmission"],
+    "category": "Risk Analysis",
+    "icon": "thermometer",
+    "color": "#1e4d3b",
+    "priority": 10,
+    "is_featured": true,
+    "query_schema": {
+      "fields": {
+        "country": {
+          "type": "enum",
+          "required": true,
+          "label": "Country",
+          "description": "Select focus country for analysis",
+          "options": ["kenya", "cameroon", "mozambique"],
+          "input_type": "select",
+          "group": "Location",
+          "order": 0
+        },
+        "disease": {
+          "type": "enum",
+          "required": true,
+          "label": "Disease",
+          "description": "Select vector-borne disease to analyze",
+          "options": ["malaria", "dengue", "zika", "sleeping_sickness", "chikungunya"],
+          "depends_on": ["country"],
+          "input_type": "select",
+          "group": "Disease",
+          "order": 1
+        },
+        "species": {
+          "type": "multi-enum",
+          "required": false,
+          "label": "Species",
+          "description": "Filter by vector species",
+          "depends_on": ["country", "disease"],
+          "multiple": true,
+          "input_type": "multi-select",
+          "group": "Disease",
+          "order": 2
+        },
+        "datetime": {
+          "type": "date-range",
+          "required": false,
+          "label": "Time Period",
+          "description": "Select date range for the data",
+          "input_type": "date-picker",
+          "group": "Temporal",
+          "order": 3
+        }
+      },
+      "defaults": {
+        "country": "kenya",
+        "datetime": "2023-01-01/2023-12-31"
+      }
+    },
+    "default_configuration": {
+      "view_config": {
+        "center": [36.8, -1.3],
+        "zoom": 6,
+        "min_zoom": 4,
+        "max_zoom": 12
+      },
+      "layers": [
+        {
+          "stac_ref": { "collection": "disease-risk-models" },
+          "filter_fields": ["country", "disease", "datetime", "species"],
+          "visible": true,
+          "z_index": 10,
+          "purpose": "focus",
+          "title": "Disease Risk Heat Map",
+          "opacity": 0.75
+        },
+        {
+          "stac_ref": { "collection": "biological-controls" },
+          "filter_fields": ["country", "disease"],
+          "visible": true,
+          "z_index": 5,
+          "purpose": "focus",
+          "title": "Interventions"
+        }
+      ],
+      "time_config": {
+        "enabled": true,
+        "field": "datetime",
+        "step": "P1M"
+      }
+    }
+  }

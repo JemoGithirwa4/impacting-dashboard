@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "malaria-risk-kenya-2023",
+      "properties": {
+        "country": "kenya",
+        "disease": "malaria",
+        "datetime": "2023-01-01/2023-12-31"
+      },
+      "assets": {
+        "risk_points": {
+          "href": "/data/stac/assets/risk-points-kenya-malaria.geojson",
+          "type": "application/geo+json",
+          "roles": ["data"],
+          "x_maplibre": {
+            "layer_type": "circle",
+            "paint": {
+              "circle-radius": 14,
+              "circle-color": [
+                "match",
+                ["get", "risk_level"],
+                "high",
+                "#7b3f40",
+                "medium",
+                "#e8d07a",
+                "#1e4d3b"
+              ],
+              "circle-opacity": 0.75
+            }
+          }
+        }
+      }
+    }
+  ]
+}

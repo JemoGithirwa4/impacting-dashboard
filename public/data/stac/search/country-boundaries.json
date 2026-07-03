@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kenya-boundary",
+      "properties": { "country": "kenya" },
+      "assets": {
+        "boundary": {
+          "href": "/data/stac/assets/kenya-boundary.geojson",
+          "type": "application/geo+json",
+          "roles": ["data"],
+          "x_maplibre": {
+            "layer_type": "fill",
+            "paint": {
+              "fill-color": "#1e4d3b",
+              "fill-opacity": 0.12,
+              "fill-outline-color": "#1e4d3b"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

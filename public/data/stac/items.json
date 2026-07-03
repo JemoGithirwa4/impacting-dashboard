@@ -1,0 +1,251 @@
+[
+  {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "species-occurrence-kenya",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.95,
+            -4.68
+          ],
+          [
+            41.89,
+            -4.68
+          ],
+          [
+            41.89,
+            5.51
+          ],
+          [
+            33.95,
+            5.51
+          ],
+          [
+            33.95,
+            -4.68
+          ]
+        ]
+      ]
+    },
+    "bbox": [
+      33.95,
+      -4.68,
+      41.89,
+      5.51
+    ],
+    "collection": "species-occurrence",
+    "datetime": "1985-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+    "properties": {
+      "country": "kenya",
+      "timestamp": "2020-01-01T00:00:00Z"
+    },
+    "assets": {
+      "data": {
+        "href": "/data/stac/assets/vectors-kenya-cameroon-mozambique.geojson",
+        "type": "application/geo+json",
+        "roles": [
+          "data"
+        ],
+        "title": "Vector occurrences — Kenya",
+        "x_maplibre": {
+          "layer_type": "circle",
+          "paint": {
+            "circle-radius": 5,
+            "circle-color": [
+              "coalesce",
+              [
+                "get",
+                "speciesColor"
+              ],
+              "#6b7280"
+            ],
+            "circle-opacity": 0.85,
+            "circle-stroke-width": 1,
+            "circle-stroke-color": "#ffffff"
+          }
+        }
+      }
+    },
+    "links": [
+      {
+        "rel": "self",
+        "href": "/api/stac/collections/species-occurrence/items/species-occurrence-kenya",
+        "type": "application/json"
+      },
+      {
+        "rel": "collection",
+        "href": "/api/stac/collections/species-occurrence",
+        "type": "application/json"
+      }
+    ]
+  },
+  {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "species-occurrence-cameroon",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8.5,
+            1.65
+          ],
+          [
+            16.2,
+            1.65
+          ],
+          [
+            16.2,
+            13.08
+          ],
+          [
+            8.5,
+            13.08
+          ],
+          [
+            8.5,
+            1.65
+          ]
+        ]
+      ]
+    },
+    "bbox": [
+      8.5,
+      1.65,
+      16.2,
+      13.08
+    ],
+    "collection": "species-occurrence",
+    "datetime": "1985-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+    "properties": {
+      "country": "cameroon",
+      "timestamp": "2020-01-01T00:00:00Z"
+    },
+    "assets": {
+      "data": {
+        "href": "/data/stac/assets/vectors-kenya-cameroon-mozambique.geojson",
+        "type": "application/geo+json",
+        "roles": [
+          "data"
+        ],
+        "title": "Vector occurrences — Cameroon",
+        "x_maplibre": {
+          "layer_type": "circle",
+          "paint": {
+            "circle-radius": 5,
+            "circle-color": [
+              "coalesce",
+              [
+                "get",
+                "speciesColor"
+              ],
+              "#6b7280"
+            ],
+            "circle-opacity": 0.85,
+            "circle-stroke-width": 1,
+            "circle-stroke-color": "#ffffff"
+          }
+        }
+      }
+    },
+    "links": [
+      {
+        "rel": "self",
+        "href": "/api/stac/collections/species-occurrence/items/species-occurrence-cameroon",
+        "type": "application/json"
+      },
+      {
+        "rel": "collection",
+        "href": "/api/stac/collections/species-occurrence",
+        "type": "application/json"
+      }
+    ]
+  },
+  {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "species-occurrence-mozambique",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            30.21,
+            -26.87
+          ],
+          [
+            40.84,
+            -26.87
+          ],
+          [
+            40.84,
+            -10.47
+          ],
+          [
+            30.21,
+            -10.47
+          ],
+          [
+            30.21,
+            -26.87
+          ]
+        ]
+      ]
+    },
+    "bbox": [
+      30.21,
+      -26.87,
+      40.84,
+      -10.47
+    ],
+    "collection": "species-occurrence",
+    "datetime": "1985-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+    "properties": {
+      "country": "mozambique",
+      "timestamp": "2020-01-01T00:00:00Z"
+    },
+    "assets": {
+      "data": {
+        "href": "/data/stac/assets/vectors-kenya-cameroon-mozambique.geojson",
+        "type": "application/geo+json",
+        "roles": [
+          "data"
+        ],
+        "title": "Vector occurrences — Mozambique",
+        "x_maplibre": {
+          "layer_type": "circle",
+          "paint": {
+            "circle-radius": 5,
+            "circle-color": [
+              "coalesce",
+              [
+                "get",
+                "speciesColor"
+              ],
+              "#6b7280"
+            ],
+            "circle-opacity": 0.85,
+            "circle-stroke-width": 1,
+            "circle-stroke-color": "#ffffff"
+          }
+        }
+      }
+    },
+    "links": [
+      {
+        "rel": "self",
+        "href": "/api/stac/collections/species-occurrence/items/species-occurrence-mozambique",
+        "type": "application/json"
+      },
+      {
+        "rel": "collection",
+        "href": "/api/stac/collections/species-occurrence",
+        "type": "application/json"
+      }
+    ]
+  }
+]

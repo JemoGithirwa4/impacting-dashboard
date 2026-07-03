@@ -1,0 +1,35 @@
+{
+  "id": "vectors-kenya-cameroon-mozambique",
+  "title": "Vector occurrences — Kenya, Cameroon, Mozambique",
+  "template_id": "disease-risk-models",
+  "query_params": {
+    "country": "kenya",
+    "datetime": "1985-01-01/2024-12-31"
+  },
+  "layers": [
+    {
+      "stac_ref": { "collection": "species-occurrence" },
+      "filter_fields": ["country", "datetime"],
+      "visible": true,
+      "z_index": 10,
+      "purpose": "focus",
+      "title": "Vector occurrences"
+    }
+  ],
+  "time_config": {
+    "enabled": true,
+    "field": "year_start",
+    "range": {
+      "min": "1985-01-01T00:00:00Z",
+      "max": "2024-12-31T23:59:59Z"
+    },
+    "step": "P1Y",
+    "current": "2015-01-01T00:00:00Z"
+  },
+  "view_config": {
+    "center": [36.8, -1.3],
+    "zoom": 6,
+    "min_zoom": 4,
+    "max_zoom": 14
+  }
+}

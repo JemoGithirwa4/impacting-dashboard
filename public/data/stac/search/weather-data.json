@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "weather-kenya-2023",
+      "properties": { "country": "kenya", "variable": "temperature" },
+      "assets": {
+        "climate_points": {
+          "href": "/data/stac/assets/risk-points-kenya-malaria.geojson",
+          "type": "application/geo+json",
+          "roles": ["data"],
+          "x_maplibre": {
+            "layer_type": "circle",
+            "paint": {
+              "circle-radius": 6,
+              "circle-color": "#3a7a6a",
+              "circle-opacity": 0.5
+            }
+          }
+        }
+      }
+    }
+  ]
+}
